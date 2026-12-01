@@ -13,7 +13,7 @@ Before all this, I studied at **Nanyang Technological University**, back when I 
 
 ## GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jackieyyang&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jackieyyang&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <img src="./assets/stats-light.svg" alt="GitHub stats and top languages" width="100%" />
+</picture>
